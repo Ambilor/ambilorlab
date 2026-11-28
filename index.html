@@ -3211,7 +3211,7 @@ window.AL_NOTAS = {
           <ol class="al-demo__steps"></ol>
           <span class="al-demo__count">1 de 6</span>
         </div>
-        <p class="al-demo__note">Demostración ilustrativa: la app se instala desde Safari o Chrome, sin pasar por una tienda; los textos pueden variar levemente según tu teléfono.</p>
+        <p class="al-demo__note">Demostración ilustrativa: se instala desde Safari o Chrome; los textos pueden variar según tu teléfono.</p>
         <div class="al-demo__fallback">
           <p class="al-demo__fbh">La instalación en 6 pasos</p>
           <ol class="al-demo__fblist"></ol>
@@ -7817,14 +7817,14 @@ function finCursor(CW, CH){
 AL_DEMOS['fin-instala'] = {
   steps: [
     { a:0, b:5.2, short:'Inicio', kicker:'Paso 1 de 5 · 2 toques', title:'Agrégala a tu inicio',
-      body:'Abres su dirección en Safari (iPhone y iPad) o en Chrome (Android), tocas Compartir y «Agregar a inicio». Queda con su ícono, como cualquier app, sin pasar por una tienda.' },
+      body:'En Safari (iPhone y iPad) o Chrome (Android) tocas Compartir y «Agregar a inicio». Queda con su ícono, como cualquier app, sin tienda.' },
     { a:5.2, b:10.4, short:'Clave', kicker:'Paso 2 de 5 · 1 toque', title:'Crea tu clave',
       body:'Tus datos se guardan cifrados en tu teléfono: sin tu clave nadie los puede leer, ni siquiera Ambilor.Lab.',
       tip:'Usa letras y números: es mucho más difícil de adivinar.' },
     { a:10.4, b:16.0, short:'Consejos', kicker:'Paso 3 de 5 · 2 toques', title:'La app te guía',
       body:'En Inicio aparece un consejo a la vez: tu presupuesto, el respaldo, los gastos fijos. Tocas «Configurar» y lo dejas listo ahí mismo.' },
     { a:16.0, b:21.2, short:'Boleta', kicker:'Paso 4 de 5 · 1 toque', title:'Escanea una boleta',
-      body:'Tocas «Escanear boleta» y le sacas una foto al timbre de la boleta electrónica: el monto, la fecha y el comercio quedan puestos. La foto se lee en tu teléfono.' },
+      body:'Le sacas una foto al timbre de la boleta electrónica: el monto, la fecha y el comercio quedan puestos. La foto se lee en tu teléfono.' },
     { a:21.2, b:26.4, short:'En dos toques', kicker:'Paso 5 de 5 · 1 toque', title:'O anótalo en dos toques',
       body:'Escribes el monto y en qué fue («Botillería»): la categoría se elige sola. Un toque y listo.' },
     { a:26.4, b:30.8, short:'Listo', kicker:'Listo', title:'Ya quedó instalada',
@@ -7939,7 +7939,7 @@ function finInstalaDibujo(H){
       txt(g, 'Nuevo gasto', L.x, 96, 36, 800, C.ink);
       const listo = lt > 2.9, monto = listo ? F.money(12990) : '$0';
       txt(g, monto, CW/2, 214, 92, 800, listo ? C.ink : C.soft, 'center');
-      const e = P.escanear; btn(g, e[0], e[1], e[2], e[3], '▦  Escanear boleta', 'primary', press(lt, 0.9), 30);
+      const e = P.escanear; btn(g, e[0], e[1], e[2], e[3], 'Escanear boleta', 'primary', press(lt, 0.9), 30);
       const cam = easeOut((lt - 1.1) / 0.3) * (1 - easeOut((lt - 2.7) / 0.3));
       if (cam > 0) {
         g.globalAlpha = cam; g.fillStyle = '#0b1220'; rr(g, 0, 0, CW, CH, 34); g.fill();
